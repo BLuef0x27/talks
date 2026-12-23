@@ -9,7 +9,7 @@ Conference talks and community presentations by **Chris H.** ([@BLuef0x27](https
 
 Employers sometimes offer leased or rental cars to their employees, providing a convenient means of transportation. However, these vehicles can also be equipped with radios that access your phone and gather personally identifiable information (PII) — names, addresses, credit-card numbers — and possibly protected health information (PHI). Drivers can also leave unsecured hard copies of the same PII/PHI behind. This poses significant risks to the privacy of lease and rental-car users, especially when the information is not removed when the lease ends or the rental is returned. The talk explores how PII and/or PHI can be exposed through lease and rental cars, the potential consequences, and the steps employers and users can take to protect their privacy.
 
-<!-- Slides / recording: add links when available. -->
+📑 **Slides:** [HackSpaceCon-2023.pptx](slides/HackSpaceCon-2023.pptx)
 
 ---
 
